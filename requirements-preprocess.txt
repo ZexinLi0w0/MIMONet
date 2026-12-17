@@ -1,0 +1,4 @@
+-r requirements.txt
+librosa>=0.10
+resampy>=0.4
+opencv-python-headless>=4.8,<5

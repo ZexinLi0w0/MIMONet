@@ -1,0 +1,47 @@
+# Local environments and editors
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.bak
+.idea/
+.vscode/
+.env
+.env.*
+
+# Input clips, extracted features and split files
+data/
+datasets/
+RAVDESS/
+CREMA-D/
+InputFaces/
+InputSpectrograms/
+Core/
+*.csv
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.flv
+*.wav
+*.zip
+*.tar*
+
+# Training and evaluation outputs
+model_weights/
+pruned_vib_mimo
+checkpoints/
+runs/
+logs/
+wandb/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.log
